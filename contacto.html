@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <style>
+        nav { background: #333; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { color: white; font-weight: bold; font-size: 24px; text-decoration: none; }
+        .nav-links a { color: white; text-decoration: none; margin-left: 20px; font-size: 14px; }
+        .btn-nav { padding: 8px 15px; border-radius: 5px; text-decoration: none; }
+         * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif;display: flex; justify-content: center; align-items: center;}
+        .contacto-contenedor { background: white; padding: 30px; border-radius: 8px; width: 300px; text-align: center; box-shadow: 0 10px 25px rgba(0,0,0,0.2); }
+        h2 { margin-bottom: 20px; }
+        form { display: flex; flex-direction: column; text-align: left; }
+        label { margin-bottom: 5px; font-weight: bold; }
+        input { padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; }
+        input[type="submit"] { background: #007bff; color: white; border: none; cursor: pointer; }
+        p { margin-top: 15px; font-size: 18px; }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">TRAVEL AR</a>
+        <div class="nav-links">
+            <a href="#">Inicio</a>
+            <a href="#">Nosotros</a>
+            <a href="#">Contacto</a>
+            <a href="iniciar sesión.html" class="btn-nav btn-login">Iniciar Sesión</a>
+            <a href="Registro.html" class="btn-nav btn-reg">Registrarse</a>
+            <a href="contacto.html" class="btn-con">Contacto</a>
+        </div>
+    </nav>
+     <div class="contacto-contenedor">
+        <h2>Contacto</h2>
+        <form action="index.html" method="POST">
+            <p>Telefonos</p>
+            <label>550 286 8595</label>
+            <label>552 697 2585</label>
+            <P>Whatsapp</P>
+            <label>550 286 8595</label> 
+            <input type="submit" value="contacto">
+        </form>
+    </div>
+</body>
+</html>
